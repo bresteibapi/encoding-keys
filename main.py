@@ -25,7 +25,7 @@ def send_and_delete(message):
 
     sent = bot.reply_to(message, new_text)
     
-    print((message.from_user.username or message.from_user.first_name))
+   
     def delete_later(chat_id, bot_msg_id, user_msg_id):
         time.sleep(150)
         try:
